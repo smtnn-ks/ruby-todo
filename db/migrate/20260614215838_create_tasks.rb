@@ -1,0 +1,11 @@
+class CreateTasks < ActiveRecord::Migration[8.1]
+  def change
+    create_table :tasks do |t|
+      t.string :title, null: false, limit: 255
+      t.boolean :done?, null: false, default: false
+      t.references :project, null: false
+
+      t.timestamps
+    end
+  end
+end

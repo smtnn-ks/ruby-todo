@@ -1,0 +1,18 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+# This model initially had no columns defined. If you add columns to the
+# model remove the "{}" from the fixture names and add the columns immediately
+# below each fixture, per the syntax in the comments below
+#
+
+work:
+  title: Work
+  description: This is a list of all work related stuff.
+  author: chris
+  users: [ chris, david ]
+
+routine:
+  title: Routine
+  description: This is a list of all routine stuff I have to do :(
+  author: david
+  users: [ david ]

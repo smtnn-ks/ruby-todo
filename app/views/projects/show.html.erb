@@ -1,0 +1,12 @@
+<h3><%= @project.title %></h3>
+<div><%= @project.description %></div>
+
+<% if @project.author == Current.user %>
+  <div style="display: flex">
+    <%= link_to edit_project_path(@project) do %>
+      <button>Edit</button>
+    <% end %>
+    <%= button_to "Delete", @project, method: :delete, data: { turbo_confirm: "Are you sure?" } %>
+    data: { turbo_confirm: "Are you sure?" } %> -->
+  </div>
+<% end %>

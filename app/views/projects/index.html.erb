@@ -1,1 +1,17 @@
 <h1>Hello, <%= authenticated? ? Current.user.nickname : "stranger" %></h1>
+
+<div>
+  <% if authenticated? %>
+    <%= link_to new_project_path do %>
+      <button>Create</button>
+    <% end %>
+  <% end %>
+</div>
+
+<% if @projects %>
+  <ul>
+    <% @projects.each do |project| %>
+      <li><%= link_to project.title, project_path(project) %></li>
+    <% end %>
+  </ul>
+<% end %>
